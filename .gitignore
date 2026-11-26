@@ -1,0 +1,11 @@
+backend/config.txt
+backend/build*/
+backend/uploads/
+uploads/
+.vscode/
+*.exe
+*.obj
+*.o
+CMakeCache.txt
+CMakeFiles/
+.env
